@@ -74,6 +74,17 @@ Building
   The log goes to ``/usr/local/var/log/openvswitch/ovs-vswitchd.log``; print
   the revalidation lines with ``grep 'OVS Revalidation:'``.
 
+Tested environment
+  ovs-orchestrator ran this version on a switch and a traffic generator with
+  the same hardware:
+
+  - CPU: Intel Xeon Gold 6530, 32 CPU cores (2 sockets × 16 cores)
+  - Memory: 128 GB
+  - NIC: Intel Ethernet Controller XL710 for 40GbE QSFP+, two ports
+    (``i40e``), bound to DPDK with ``uio_pci_generic``
+  - OS: Ubuntu 22.04.5 LTS, Linux 5.15
+  - Software: DPDK 21.11, GCC 11.4.0
+
 What is Open vSwitch?
 ---------------------
 
