@@ -31,14 +31,14 @@ Revalidation log line (``ofproto/ofproto-dpif-upcall.c``)
   ``flows``                     datapath flows (cache entries) at the start of
                                 the round
   ``megaflows_revalidated``     cache entries whose actions were re-translated
-                                against the current OpenFlow rules in this round
+                                against the current Openflow rules in this round
   ``duration``                  time from the start of the datapath flow dump
                                 to the end of the sweep: dumping the flows,
                                 revalidating them and deleting the stale ones
   ``flow_limit``                the datapath flow limit
   ============================  ===============================================
 
-  Entries are re-translated only when the OpenFlow rules have changed since
+  Entries are re-translated only when the Openflow rules have changed since
   they were last checked, so rounds without rule changes log nothing. A rule
   update usually produces two lines a few hundred milliseconds apart. To count
   the re-translated entries, ``revalidate_ukey()`` returns whether it
